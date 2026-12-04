@@ -1,0 +1,35 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Fri Dec  4 05:35:45 2026
+[*]
+[dumpfile] "/home/vidyashree/Task18/VSDBabySoC/output/pre_synth_sim/pre_synth_sim.vcd"
+[dumpfile_mtime] "Fri Dec  4 04:39:06 2026"
+[dumpfile_size] 1486674
+[savefile] "/home/vidyashree/Task18/VSDBabySoC/output/pre_synth_sim/pre_synth_sim.gtkw"
+[timestart] 83667000
+[size] 1853 1001
+[pos] -27 -24
+*-17.534618 84429668 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] vsdbabysoc_tb.
+[treeopen] vsdbabysoc_tb.uut.
+[treeopen] vsdbabysoc_tb.uut.core.
+[sst_width] 278
+[signals_width] 150
+[sst_expanded] 1
+[sst_vpaned_height] 297
+@28
+vsdbabysoc_tb.uut.REF
+vsdbabysoc_tb.uut.CLK
+vsdbabysoc_tb.reset
+@22
+vsdbabysoc_tb.uut.RV_TO_DAC[9:0]
+@8028
+vsdbabysoc_tb.uut.dac.OUT
+@20001
+-
+@200
+-
+@20000
+-
+[pattern_trace] 1
+[pattern_trace] 0

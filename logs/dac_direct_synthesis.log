@@ -1,0 +1,12 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `read_verilog src/module/avsddac.v; synth -top avsddac' --
+
+1. Executing Verilog-2005 frontend: src/module/avsddac.v
+src/module/avsddac.v:14: ERROR: syntax error, unexpected TOK_REAL
